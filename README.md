@@ -40,9 +40,9 @@
 ## 📕 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [🌱 규칙이 없는 팀에서는 규칙을 만드는 사람이 된다](https://velog.io/@dev-hsl-960221/ajd-early-stage-backend-retrospective)
 - [🧾 [Daum] 메일 백엔드 경력 채용 후기 서류부터 라이브 코딩까지](https://velog.io/@dev-hsl-960221/daum-mail-backend-hiring-review)
 - [🤖 Claude Code로 짠 코드 Codex에게 한 번 더 리뷰받기](https://velog.io/@dev-hsl-960221/claude-code-codex-review)
 - [🎒 남은 연차로 가장 오래 쉬는 법을 배낭 문제로 풀었다](https://velog.io/@dev-hsl-960221/leave-knapsack-dp)
 - [⛰️ 친구와 같이 오르는 3D 등산 웹 앱 「오르자」](https://velog.io/@dev-hsl-960221/oreuja-3d-hiking-web-app)
-- [🔐 Refresh Token Rotation에서 동시 갱신이 탈취로 오판될 때](https://velog.io/@dev-hsl-960221/refresh-token-rotation-concurrent-refresh)
 <!-- BLOG-POST-LIST:END -->
