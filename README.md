@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F6B4F,100:7FB77E&height=180&section=header&text=%EC%9D%B4%ED%98%B8%EC%84%B1&fontColor=ffffff&fontSize=60&fontAlignY=38" alt="이호성" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F6B4F,100:7FB77E&height=180&section=header&text=%EC%9D%B4%ED%98%B8%EC%84%B1&fontColor=ffffff&fontSize=60&fontAlignY=38" alt="Dev96" />
 
 </div>
 
 ## 👋 안녕하세요
 
-백엔드 개발자 이호성입니다. 겪은 문제와 고친 과정을 velog에 남깁니다.
+백엔드 개발자입니다. 겪은 문제와 고친 과정을 velog에 남깁니다.
 
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@dev-hsl-960221) [![About](https://img.shields.io/badge/About-333333?style=for-the-badge&logo=readdotcv&logoColor=white)](https://velog.io/@dev-hsl-960221/about) [![Email](https://img.shields.io/badge/Email-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:tkddlfdlfemd@naver.com)
 
