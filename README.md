@@ -40,9 +40,9 @@
 ## 📕 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [🐢 WHERE 한 줄 넣었더니 목록 API가 20초 걸렸다](https://velog.io/@dev-hsl-960221/where-clause-made-list-api-20s)
 - [🔒 레거시 테이블에서 @Version 없이 낙관적 락을 만들었다](https://velog.io/@dev-hsl-960221/lost-update-content-hash-version)
 - [🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다](https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set)
 - [🖼️ 이미지를 바꿨는데 앱에는 7일 뒤에 보인다? CloudFront에 max-age 붙인 기록](https://velog.io/@dev-hsl-960221/cloudfront-cache-control-max-age-etag)
 - [🔬 AI에게는 마이크로매니지먼트가 통한다](https://velog.io/@dev-hsl-960221/ai-micromanagement-works)
-- [💬 AI와 일하며 잃은 것과 남은 것](https://velog.io/@dev-hsl-960221/ai-era-developer-self-efficacy)
 <!-- BLOG-POST-LIST:END -->
